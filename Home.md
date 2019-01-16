@@ -1,6 +1,8 @@
 Welcome to the genie-portal wiki!
- - [ ] Screen width (integer)
- - [x] Service worker support
- - [x] Fetch support
- - [ ] CSS flexbox support
- - [ ] Custom elements
+ - [ ] document your shit!
+ - [x] have fun!
+ - [x] stay organized
+ - [ ] design-driven management!
+ - [ ] test-driven development!
+
+<img src="https://github.com/GenusDev/assets/blob/master/GDCoin-softended-01-01.png" width="200" height="200" />
