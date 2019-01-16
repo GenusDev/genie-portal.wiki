@@ -39,7 +39,7 @@
     Back End
     <ul>
       <li>
-          <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.pnghttps://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/users_and_authentication">users and authentication</a>
       </li>
       <li>
