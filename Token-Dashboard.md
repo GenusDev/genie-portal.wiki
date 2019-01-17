@@ -32,15 +32,15 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-2-sidereacts.png" />  
 
-- [ ]Save current price view as it is, and make new token based view a new view to shift to.
+- [ ]Save current price view as it is, and make new token based view a new view to shift to.  
  * We will keep it as a view to shift to.  
 - [ ]Using a copy of the previous token dashboard, create rects that extend into the sides of both windows
 - [ ]Unlike in designs have both fill squares match and extend the height of the chart.
-- [ ]Create overlapping fill rects based on the indicated color that populate the underlying hollow transparent rects based on the tokens or earnings held
+- [ ]Create overlapping fill rects based on the indicated color that populate the underlying hollow transparent rects based on the tokens or earnings held  
  * The total tokens held or earnings made should be the height of each rect
  * The overlapping rect changes with hover showing the holdings at each point in time.
 - [ ]Show difference between active and inactive as a transparency difference of two overlapping rects.
-- [ ]Put in amount of token text that only shows on hover
+- [ ]Put in amount of token text that only shows on hover  
  * Break into two lines, (unlike what is in designs)
 
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-3-sidereacts.png" />
