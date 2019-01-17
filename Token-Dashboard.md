@@ -6,7 +6,9 @@ https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9
 
 
 ### Hide dashboards
+
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" />
+
 - [ ] Set each dashboard to hide on load
 - [ ] Build and center project and token dashboards with three icons as shown and toggles that on click change color to the focus teal color
 This color switches
@@ -28,7 +30,7 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 
 ### 4) Build side rects
 
-<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-2-sidereacts.png" />
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-2-sidereacts.png" />  
 
 - [ ]Save current price view as it is, and make new token based view a new view to shift to.
  * We will keep it as a view to shift to.  
