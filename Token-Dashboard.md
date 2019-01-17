@@ -7,7 +7,7 @@ https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9
 
 ### Hide dashboards
 
-<img align="center" src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" />
+<img align="middle" src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" />
 
 - [ ] Set each dashboard to hide on load
 - [ ] Build and center project and token dashboards with three icons as shown and toggles that on click change color to the focus teal color
@@ -53,13 +53,13 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-4-xaxislines.png" />
 
 
-- [ ]Realign current x axis line calls to reflect new data references, tokens on the right side, earnings on the left.
+- [ ] Realign current x axis line calls to reflect new data references, tokens on the right side, earnings on the left.
  * Only shows on hover
  * Let black main line push back on hover (increase transparency)
 
 ### 6) Add in second line for active token distributions,
-- [ ]Second line of active tokens also only shows on hover
-- [ ]Make slightly thicker and the same color as the reference to the side
+- [ ] Second line of active tokens also only shows on hover
+- [ ] Make slightly thicker and the same color as the reference to the side
 
 ### 7) Shift total tokens held bar into a narrow black or grey line that is used as a date reference point only.
 
