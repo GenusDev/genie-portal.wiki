@@ -6,9 +6,7 @@ https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9
 
 
 ### Hide dashboards
-
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" />
-
 - [ ] Set each dashboard to hide on load
 - [ ] Build and center project and token dashboards with three icons as shown and toggles that on click change color to the focus teal color
 This color switches
@@ -20,7 +18,7 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 
 ### 2) Seed database with user token holdings data and earnings data
 - [ ] Will need to seed the database with user tokens held, split between active and non-deployed tokens
-- [ ] Let’s try to aim to use on-chain data as much as possible, will work with steven to facilitate this this week.
+- [ ] Let’s try to aim to use on-chain data as much as possible, will work with Steven to facilitate this this week.
 - [ ] Will need to create an expected set of earnings data, ideally linked to specific projects. This data will eventually come from on-chain listeners from project manager wallets for dividend payments.
 
 ### 3) Refactor d3 code and put in HOC
