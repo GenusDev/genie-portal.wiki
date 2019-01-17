@@ -1,5 +1,5 @@
 # Token Dashboard
-SPRINT GOAL  - “Refactor d3 dashboard to account for the number of tokens held primarily and earnings, rather than the price.”
+**SPRINT GOAL**  - “_Refactor d3 dashboard to account for the number of tokens held primarily and earnings, rather than the price._”
 
 ## Design:
 https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9

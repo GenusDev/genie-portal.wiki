@@ -56,7 +56,7 @@
           <a href="https://github.com/GenusDev/genie-portal/wiki/Info-Modals">Info Modals</a>
       </li>
       <li> - [ ]
-          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <img src="https://cdn0.iconfinder.com/data/icons/zondicons/20/chart-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard">Token Dashboard</a>
       </li>
       <li> - [ ]
