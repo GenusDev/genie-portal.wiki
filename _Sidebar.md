@@ -6,7 +6,7 @@
           <img src="https://www.freeiconspng.com/uploads/contract-icon-11.gif" alt="Smiley face" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/brief">brief</a>
       </li>
-      <li> - [ ]
+      <li> - [x]
           <img src="https://img.icons8.com/ios/1600/design.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/designs">designs</a>
           <ul>
@@ -59,20 +59,20 @@
           <img src="https://cdn0.iconfinder.com/data/icons/zondicons/20/chart-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard">Token Dashboard</a>
       </li>
-      <li> - [ ]
-          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+      <li> - [x]
+          <img src="https://cdn1.iconfinder.com/data/icons/free-98-icons/32/line-chart_4-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard">Project Dashboard</a>
       </li>
       <li> - [ ]
-          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/bar-chart-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---Vote-Shift-View">Project Dashboard - Vote Shift View</a>
       </li>
-      <li> - [ ]
-          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+      <li> - [x]
+          <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Modals">Project Modals</a>
       </li>
-      <li> - [ ]
-          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+      <li> - [x]
+          <img src="https://cdn4.iconfinder.com/data/icons/technology-83/1000/control_version_control_summary_paper_dashboard_technology_version-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Pitch-Projects-Dropdown">Pitch Projects Dropdown</a>
       </li>      
     </ul>
@@ -81,7 +81,7 @@
     Back End - Blockchain Framework
     <ul>
       <li> - [ ]
-          <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.png" alt="icon" height="10" width="10">
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
           <a href="#">Smart Contracts</a>
       </li>
       <li> - [ ]

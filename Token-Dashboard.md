@@ -6,7 +6,9 @@ https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9
 
 
 ### Hide dashboards
+
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" />
+
 - [ ] Set each dashboard to hide on load
 - [ ] Build and center project and token dashboards with three icons as shown and toggles that on click change color to the focus teal color
 This color switches
@@ -27,7 +29,9 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 
 
 ### 4) Build side rects
+
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-2-sidereacts.png" />
+
 - [ ]Save current price view as it is, and make new token based view a new view to shift to.
  * We will keep it as a view to shift to.  
 - [ ]Using a copy of the previous token dashboard, create rects that extend into the sides of both windows
@@ -38,11 +42,14 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 - [ ]Show difference between active and inactive as a transparency difference of two overlapping rects.
 - [ ]Put in amount of token text that only shows on hover
  * Break into two lines, (unlike what is in designs)
+
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-3-sidereacts.png" />
 
 
 ### 5) Link xAxis line references
+
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-4-xaxislines.png" />
+
 - [ ]Realign current x axis line calls to reflect new data references, tokens on the right side, earnings on the left.
  * Only shows on hover
  * Let black main line push back on hover (increase transparency)
