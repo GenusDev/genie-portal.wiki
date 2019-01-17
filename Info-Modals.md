@@ -1,5 +1,3 @@
-# Info Modals
-
 - [ ] **Landing Page**  
 For now the landing page/component will render the d3 visualization being used as the placeholder site.
 
