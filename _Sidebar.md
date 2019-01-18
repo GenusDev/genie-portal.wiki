@@ -78,7 +78,7 @@
     </ul>
   </li>
   <li>
-    Back End - Blockchain Framework
+    Blockchain Framework
     <ul>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
