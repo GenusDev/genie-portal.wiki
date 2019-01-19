@@ -44,7 +44,7 @@
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
-          <a href="#">Data Structure</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/data-structures">Data Structure</a>
       </li>
     </ul>
   </li>
