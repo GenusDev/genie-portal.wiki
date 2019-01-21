@@ -68,20 +68,21 @@ Allowed users to upload a json file with cashflow information on their project c
  * We pass in this discount factor into our NetPresentValue function as the first argument, and the cashflows get passed in.
     * **Note** - created for now, will be adapted in the future.
 
-
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-pitchprojectdropdown-cashflows.png" /></p>
 
 
 - [x] **Model Pop-up**  
 Drop-Pin Modal: After the user types in an initial latitude and longitude on the form, they can click the drop pin button to open up a leaflet modal that shows them the coordinates on a map. They can then move the pin around as desired or enter new coordinates.
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-pitchprojectdropdown-3dmodal.png" /></p>
 
 # Future Development
 
 ## Minor Bugs:
 - [ ] remove required lat/long entry in pitch module @rnowusu@outlook.com
 - [ ] Window for structuring data
-- [ ] Potentially link to a google doc instead
-- [ ] have the google doc have functionality for converting monthly data or yearly data into quarterly data
-- [ ] Variables for changes in rate over time
-- [ ] Votes contributed
-- [ ] Change on each project completed
-- [ ] Cashflow to capital ratio
+ * Potentially link to a google doc instead
+   * have the google doc have functionality for converting monthly data or yearly data into quarterly data
+ * Variables for changes in rate over time
+   * Votes contributed
+   * Change on each project completed
+   * Cashflow to capital ratio
