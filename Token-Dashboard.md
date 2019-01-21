@@ -7,7 +7,7 @@ https://drive.google.com/open?id=1l29ZTfv9VOWv13Idue5tqJgljh_CRGJ9
 
 ### Hide dashboards
 
-<p><img  src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-1-toggles.png" vertical-align="middle" /></p>
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--04.png" /></p>
 
 - [ ] Set each dashboard to hide on load
 - [ ] Build and center project and token dashboards with three icons as shown and toggles that on click change color to the focus teal color
