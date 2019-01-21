@@ -9,6 +9,8 @@ Kozuka Gothic (medium, light, bold, regular, extra-light)
 
 Download font here
 
+https://www.tablesgenerator.com/html_tables 
+
 Colors used in designs:
 
 
