@@ -44,7 +44,11 @@
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+<<<<<<< HEAD
           <a href="#">data structure</a>
+=======
+          <a href="https://github.com/GenusDev/genie-portal/wiki/data-structures">Data Structure</a>
+>>>>>>> d225dd17733c56b4ae019a9493a6287c5b64c07f
       </li>
     </ul>
   </li>
@@ -78,7 +82,7 @@
     </ul>
   </li>
   <li>
-    Back End - Blockchain Framework
+    Blockchain Framework
     <ul>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
@@ -94,7 +98,11 @@
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+<<<<<<< HEAD
           <a href="#">smart contract - compilation</a>
+=======
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Blockchain-Tests"> blockchain tests</a>
+>>>>>>> d225dd17733c56b4ae019a9493a6287c5b64c07f
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
