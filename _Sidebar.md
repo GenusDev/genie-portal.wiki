@@ -65,7 +65,7 @@
       </li>
       <li> - [ ]
           <img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/bar-chart-512.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---Vote-Shift-View">project dashboard - vote vhift view</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---Vote-Shift-View">project dashboard - vote shift view</a>
       </li>
       <li> - [x]
           <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
