@@ -6,7 +6,7 @@ The following is the proposed logo and name for the site.
 
 ![Genus Logo](https://drive.google.com/drive/folders/1nkNNJqrUBm1QeduS6Egg19U-cIK3xm-G)
 
-𐤳 (A) Style Classification System to Enable Modularity
+-[ ] (A) Style Classification System to Enable Modularity
 Using css variables, we need to identify which factors should be modularized for a scaling up of the project so their imagery, text, files, fonts and colors can be switched out. 
 
 Styling Considerations
