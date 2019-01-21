@@ -53,7 +53,7 @@ Have it hide and recenter dashboard on re-clicking the same view highlighted
 <img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-tokendashboard-4-xaxislines.png" />
 
 
-- [ ] Realign current x axis line calls to reflect new data references, tokens on the right side, earnings on the left.
+- [x] Realign current x axis line calls to reflect new data references, tokens on the right side, earnings on the left.
  * Only shows on hover
  * Let black main line push back on hover (increase transparency)
 
