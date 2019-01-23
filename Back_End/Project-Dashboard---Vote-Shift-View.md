@@ -232,23 +232,23 @@ Props:
 * Votes per project
 * Votes not dedicated
 
-- [ ] On Click, all projects but the project clicked fade back, and the detals about that project are displayed statically.
+- [x] On Click, all projects but the project clicked fade back, and the detals about that project are displayed statically.
 - [ ] Structure data by votes - per project and votes not dedicated
-- [ ] Build svg for tool with a brown rect with curved edges
-- [ ] Put in two small sub rects,  
+- [x] Build svg for tool with a brown rect with curved edges
+- [x] Put in two small sub rects,  
 potentially using the same partition method as the vote percentage breakdown, whose widths dimensions match vote breakdown.  fill left side of vote shift tool blue, fill the right side white
-- [ ] Build vote shift line  
+- [x] Build vote shift line  
 that is placed between the two rects with a small 5px bufferv
 - [ ] Create drag effects for bar in vote shift tool
-- [ ] Add text indicating project votes and open votes
-- [ ] initialize position of vote bar as a function of ratio of project votes to open votes
-- [ ] add log button
- - [ ] log button does not show unless vote bar has been moved
- - [ ]hover  effects changes colors
+- [x] Add text indicating project votes and open votes
+- [x] initialize position of vote bar as a function of ratio of project votes to open votes
+- [x] add log button
+ - [x] log button does not show unless vote bar has been moved
+ - [x] hover  effects changes colors
  when clicked, voting tool closes
 - [ ] On log click, call is made to the blockchain and vote shift tool exits and the upper component re-renders potentially shifting order of projects
-- [ ] When clicking significantly out of the vote shift tool or on another project, vote shift tool closes without making a call to the blockchain. Log button is required for shift.
-- [ ] Add +/- buttons, keep hover text for projects when clicked,
+- [x] When clicking significantly out of the vote shift tool or on another project, vote shift tool closes without making a call to the blockchain. Log button is required for shift.
+- [x] Add up/down arrows buttons, keep hover text for projects when clicked,
 
 
 ### BlockChain / State Interactions
