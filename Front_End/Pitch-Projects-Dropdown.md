@@ -1,7 +1,7 @@
 **SPRINT GOAL**  - “_Build out pitch projects drop down to incorporate the actually needed variables, using helping modules, while creating the algorithms for inferring the data points from the cash flow inputted. And sense the blockchain functionality for pitchProject is finished, we will link this to start integrating the blockchain functionality_.  ”
 
 # Design:
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--25.png" /></p>
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--26.png" /></p>
 
 # Purpose:
 Create form that allows the developer to pitch projects, whose attributes will populate the database with project specific info that will be used for data visualizations throughout.
@@ -52,11 +52,11 @@ The ethos around the module is to take in the cashflow input, and then use this 
 # Features:
 
 ## location data
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--26.png" /></p>
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--27.png" /></p>
 Drop-Pin Modal: After the user types in an initial latitude and longitude on the form, they can click the drop pin button to open up a leaflet modal that shows them the coordinates on a map. They can then move the pin around as desired or enter new coordinates.
 
 ## cashflow structuring module
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--27.png" /></p>
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--28.png" /></p>
 To be reused in the project modules when in edit mode for editing the cashflows of a project. Ideally future cashflows will stem from blockchain dividend distributions.
 
 
