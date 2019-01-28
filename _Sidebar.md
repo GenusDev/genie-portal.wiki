@@ -67,6 +67,14 @@
           <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/update-profile-info">update profile info</a>
       </li>
+      <li> - [x]
+          <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/admin-inteface">admin inteface</a>
+      </li>
+      <li> - [x]
+          <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/wallet-management">wallet management</a>
+      </li>
       <li> - [ ]
           <img src="https://cdn0.iconfinder.com/data/icons/zondicons/20/chart-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard-quantity">token dashboard (quantity)</a>
@@ -100,26 +108,51 @@
   <li>
     Blockchain Framework
     <ul>
+    <li> - [ ]
+        <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+        <a href="https://github.com/GenusDev/genie-portal/wiki/dev-frameworks">development frameworks</a>
+    </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
-          <a href="#">smart contracts</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/blockchain-event-calls"> event calls </a>
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
-          <a href="#">contract read function</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/blockchain-migration-issues">migration issues</a>
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
-          <a href="#">contract - events</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/contract-hierarchy">contract hierarchy</a>
       </li>
+
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Blockchain-Tests"> blockchain tests</a>
       </li>
       <li> - [ ]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
-          <a href="#">smart contract - deployment</a>
-      </li>      
+          <a href="https://github.com/GenusDev/genie-portal/wiki/crowdsale-functionality">crowdsale functionality</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/token-functionality">token functionality</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/dividends-functionality">dividends functionality</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/project-functionality">project functionality</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/refunds-functionality">refunds functionality</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/voting-functionality">voting functionality</a>
+      </li>
     </ul>
   </li>
 </ul>
