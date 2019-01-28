@@ -23,11 +23,15 @@
     <ul>
       <li> - [ ]
           <img src="https://www.thx.com/assets/uploads/2018/05/thx-testing-icon-c.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/brief">testing</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/test-frameworks">test frameworks</a>
       </li>
       <li> - [ ]
           <img src="https://static.thenounproject.com/png/181229-200.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/designs">dependencies</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/dependencies">dependencies</a>
+      </li>
+      <li> - [ ]
+          <img src="https://static.thenounproject.com/png/181229-200.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/user-profiles">user profiles</a>
       </li>
     </ul>
   </li>
@@ -38,10 +42,11 @@
           <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/users_and_authentication">users and authentication</a>
       </li>
-      <li> - [ ]
+      <li> - [x]
           <img src="https://cdn3.iconfinder.com/data/icons/linecons-free-vector-icons-pack/32/data-128.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/data-structures">data structure</a>
       </li>
+
     </ul>
   </li>
   <li>
@@ -49,19 +54,35 @@
     <ul>
       <li> - [ ]
           <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/landing-page">landing page</a>
+      </li>
+      <li> - [ ]
+          <img src="http://www.benhallbenhall.com/wp-content/uploads/2014/12/padlock-icon-hi.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Info-Modals">info modals</a>
+      </li>
+      <li> - [x]
+          <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/registration-and-signin">registration and signin</a>
+      </li>
+      <li> - [x]
+          <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/update-profile-info">update profile info</a>
       </li>
       <li> - [ ]
           <img src="https://cdn0.iconfinder.com/data/icons/zondicons/20/chart-512.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard">token dashboard</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard-quantity">token dashboard (quantity)</a>
       </li>
-      <li> - [x]
-          <img src="https://cdn1.iconfinder.com/data/icons/free-98-icons/32/line-chart_4-512.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard">project dashboard</a>
+      <li> - [ ]
+          <img src="https://cdn0.iconfinder.com/data/icons/zondicons/20/chart-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Token-Dashboard-price">token dashboard (price)</a>
       </li>
       <li> - [ ]
           <img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/bar-chart-512.png" alt="icon" height="10" width="10">
-          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---Vote-Shift-View">project dashboard - vote shift view</a>
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---Vote-Shift-View">project dashboard (vote shift view)</a>
+      </li>
+      <li> - [ ]
+          <img src="https://cdn2.iconfinder.com/data/icons/font-awesome/1792/bar-chart-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/Project-Dashboard---loc-View">project dashboard (loc view)</a>
       </li>
       <li> - [x]
           <img src="https://cdn2.iconfinder.com/data/icons/maki/100/commerical-building-512.png" alt="icon" height="10" width="10">
@@ -70,7 +91,7 @@
       <li> - [x]
           <img src="https://cdn4.iconfinder.com/data/icons/technology-83/1000/control_version_control_summary_paper_dashboard_technology_version-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Pitch-Projects-Dropdown">pitch projects dropdown</a>
-      </li>      
+      </li>
     </ul>
   </li>
   <li>
