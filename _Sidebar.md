@@ -89,6 +89,10 @@
       </li>
       <li> - [x]
           <img src="https://cdn4.iconfinder.com/data/icons/technology-83/1000/control_version_control_summary_paper_dashboard_technology_version-512.png" alt="icon" height="10" width="10">
+          <a href="https://github.com/GenusDev/genie-portal/wiki/buy-button">buy button</a>
+      </li>
+      <li> - [x]
+          <img src="https://cdn4.iconfinder.com/data/icons/technology-83/1000/control_version_control_summary_paper_dashboard_technology_version-512.png" alt="icon" height="10" width="10">
           <a href="https://github.com/GenusDev/genie-portal/wiki/Pitch-Projects-Dropdown">pitch projects dropdown</a>
       </li>
     </ul>

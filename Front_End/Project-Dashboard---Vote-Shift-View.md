@@ -2,25 +2,27 @@
 
 ## Design:
 
+<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--29.png" /></p>
 
 Component Hierarchy  
-| Token Dashboard   
-|	|  Project Dashboard Toggle Shift View   
-|	|   Location View  ….(forcemap)  
-|	|  Vote View (SVG 1)  
-|	|  	| Capital Being Raised line over time  
-|	|  	| Capital Raised Blue Square (props = capital raised) (SVG 2)  
-|	|  	| Deployed Project layer  
-|	|  	| 	| Project NOI circles (props = NOI, Project specific capital Raised Lines,)  
-|	|  	| 	| Capital Raised Lines (props = Project specific capital Raised Lines, )  
-|	|  	| 	| (recyclable component for each line)  
-|	|  	| Capital Being Raised Brown Square (props = capital being raised) (SVG 3)  
-|	|  	|	|  PitchedProjectContainer   
-|	|  	|	|  	| PitchedProjects (props = vote%, valuation, capitalNeeds)  
-|	|  	|	|  	| 	|VoteBreakdown  
-|	|  	|	|  	| 	| CapitalNeedsExtention   
-|	|  	|	|  	| 	| ValuationExtension  
-|	|  	|	|  	|(recyclable component for each box)
+> Token Dashboard   
+> >  Project Dashboard Toggle Shift View   
+> >    Location View  ….(forcemap)  
+> >   Vote View (SVG 1)  
+>>>  Capital Being Raised line over time  
+>>> Capital Raised Blue Square (props = capital raised) (SVG 2)  
+>>>  Deployed Project layer  
+>>>> Project NOI circles (props = NOI, Project specific capital Raised Lines,)  
+>>>> Capital Raised Lines (props = Project specific capital Raised Lines, )  
+>>>> (recyclable component for each line)  
+
+>>> Capital Being Raised Brown Square (props = capital being raised) (SVG 3)  
+>>>> PitchedProjectContainer   
+>>>>  PitchedProjects (props = vote%, valuation, capitalNeeds)  
+>>>>> VoteBreakdown  
+>>>>>  CapitalNeedsExtention   
+>>>>> ValuationExtension  
+>>>>> (recyclable component for each box)
 
 ## Inputs: (User primary interaction)
 **The primary input by the user is ‘votes’**: When a user opens the project dashboard, projects are broken down by capital requirements and overall valuation. After analysis, the user enters new votes or allocates existing votes to desired projects.
@@ -66,7 +68,8 @@ Derive a capitalBeingRaised
 
 ### Project Dashboard Toggle Shift View
 
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--29.png" /></p>
+
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/toggle.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
 
 The toggle should shift out various modes of the project dashboard by clicking the white portion of the toggle. On hover,  the text on the right should change to text relevant to the mode being used. Use icons as shown for now. Third view has yet to be developed and will remain as a filler with no text info and a blank icon.
 - [ ] build out toggle outline with curved edges
@@ -87,6 +90,8 @@ The toggle should shift out various modes of the project dashboard by clicking t
   Range : 0, 400
 
 ### Capital Raised Blue Square
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/blueSquare.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
 
 The blue rect will extend down from 400 pixels, at a set constant amount based on capital raised. The blue rect will then extend down further as new projects are introduced and new capital is deployed.
 
@@ -98,6 +103,8 @@ The intention is that this square is pushed backed significantly, meaning that t
 - [ ] Make the text hidden and show only on hover.
 
 ### Capital Being Raised Brown Square
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/brownSquare.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
 
 This component will append an SVG or rect that extends from 400 pixels down from the start of the main view SVG. This component will contain everything above the blue previous capital section. The top level of the svg should have a brown, moderately transparent (%50) rect that spans the width of the page and has a height determined, relatively by the capital raised in the current cycle. There will be a prop indicating the capital raised in the current cycle. Because this box is to sit above the previous line, it will be important for the svg to start where the other finishes.
 
@@ -107,6 +114,7 @@ This component will append an SVG or rect that extends from 400 pixels down from
 Text for both the amount raised and the capital being raised label should be placed in the middle of the current square, set some distance from the sides. And should only show on hover.
 
 ### Capital Being Raised lines over time
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/overTime.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
 
 props
 * capital (determined by a function of total capital - current cycle capital)
@@ -156,6 +164,8 @@ here, the data structure is an array with data for each day. the day is the day,
 
 ### Deployed Project layer
 
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/deployedLayer.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
 **Project NOI circles (props = NOI, Project specific capital Raised Lines,)**  
 Will have to pass time x scale and y scale down as props. Text hovers show when over blue rect, so may also pass down on hover state variable. Make the circle and line component structure recyclable so you can loop through them for each project.
 - [ ] Create project circle width set to the NOI of each project
@@ -180,6 +190,7 @@ Prospective Projects will be a recyclable component layer that feeds in vote%, v
  * Will potentially also need to pass down state of market cap reached or not as props to sub-components.
 
 ### Vote Ratio Breakdown
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/voteBreakdown.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
 
 Props
 * vote percentage (represented as a decimal from .01-1.0)
@@ -192,6 +203,8 @@ https://d3indepth.com/layouts/
 - [ ] Place text midway (probably better if greyish white)
 
 ### Capital Needs Extension
+
+
 Props
 * capital required
 * valuation
@@ -200,7 +213,8 @@ Props
 
 Unlike in the designs below, there will be a small buffer on each side of the capital needs as it extends up, even the edge cases. You could append rects whose start and ends correspond with their vote percentages, or you could make this an extension of the d3 partition layout. For now we will assume you are just appending rects.
 
-<p><img src="" /></p>
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/capNeeds.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
 
 - [ ] Append rects to the svg whose x base is 400, whose width is the vote share with a 10% buffer on each side.  
 - [ ] Height is determined by the capital required to deploy the project.  
@@ -214,6 +228,7 @@ Will need a separate y-scaling function for this that takes 0 to two times the h
  * If clicked twice, potentially open up projectModal for more info
 
 ### ValuationExtension
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/valExtension.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
 
 
 This is a sub-component of CurrentVotingCycle. It is an svg nested within the outer svg which contains visualizations of all the pitched projects, as seen in the image above. On hover, text will appear as shown in the image above.
@@ -226,7 +241,12 @@ This is a sub-component of CurrentVotingCycle. It is an svg nested within the ou
 
 ### VoteShiftTool
 
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--32.png" /></p>
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/voteShift1.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/voteShift2.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
+<img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/projectDashboard/voteShiftView/voteShift3.png" alt="screenshot" style="width:180px; display: inline-block; margin-left:4px; float:right "/>
+
 
 Props:
 * Votes per project
