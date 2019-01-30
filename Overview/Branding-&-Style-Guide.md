@@ -86,7 +86,7 @@
   <tr>
     <td class="tg-0lax">Tan</td>
     <td class="tg-0lax">A59A91</td>
-    <td style="background-color: #A59A91;"></td>
+    <td style="display: inline-block; width: 75px;  height: 20px; background-color: #A59A91;"></td>
   </tr>
 </table>
 
