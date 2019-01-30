@@ -86,7 +86,7 @@
   <tr>
     <td class="tg-0lax">Tan</td>
     <td class="tg-0lax">A59A91</td>
-    <td class="tg-fgjk"></td>
+    <td class="tg-fgjk" style="background-color: #A59A91"></td>
   </tr>
 </table>
 
