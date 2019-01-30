@@ -15,23 +15,7 @@
 
 **COLORS:**
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg .tg-my66{background-color:#8c898b;text-align:left;vertical-align:top}
-.tg .tg-0euk{background-color:#073444;text-align:left;vertical-align:top}
-.tg .tg-h1e5{background-color:#d3beb7;text-align:left;vertical-align:top}
-.tg .tg-crw8{background-color:#061e24;text-align:left;vertical-align:top}
-.tg .tg-fgjk{background-color:#a59a91;text-align:left;vertical-align:top}
-.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-.tg .tg-e407{background-color:#ab7a5e;text-align:left;vertical-align:top}
-.tg .tg-ckik{background-color:#1f6d6c;text-align:left;vertical-align:top}
-.tg .tg-aeq4{background-color:#323b4f;text-align:left;vertical-align:top}
-.tg .tg-6990{background-color:#dedbcf;color:#dedbcf;text-align:left;vertical-align:top}
-.tg .tg-jn1j{background-color:#736566;text-align:left;vertical-align:top}
-</style>
+
 <table class="tg">
   <tr>
     <th class="tg-0pky">Color Name</th>
