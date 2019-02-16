@@ -17,6 +17,12 @@ We need to figure out how our token is going to interact with external exchanges
 
 We need to figure out what information we need to collect about our users initially. The nature of this data will likely change, but we still need to know where this authentication process will fit with respect to the current application. I'm thinking that the buyTokens method will need to have a buffer contract. The buffer contract will authenticate investors, and then hit the crowdsale and buy tokens on its behalf. As legal requirements change, we can upgrade the buffer.  
 
+The ethereum community has built several tools for authenticating users based on personal information. They all operate by hashing the information with their keys. Whenever a user wants to do something, they need to re-enter their information. The hash produced by this information is compared to the hash stored in the contract. 
+
+The problem with all of these approaches, however, is that they keep all of the user's data encrypted. In other words, we wont actually be able to access the personal information and let regulators know who our investors are. What we can potentially do is store personal information on the blockchain in private variables that only we can access. This obviously restricts the degree to which everything is 'decentralized', but if we need certain information about users now, I think its more in line with the technology to at least keep in on the blockchain. 
+
+We can potentially use this data to implement a more democratic voting system, too. We can allow one vote per set of personal information. Obviously this system would still have holes though. Users can just sign up entering slightly different information, like a different address, or just straight up lie about who they are. 
+
 ## Escrow 
 
 Legit ICOs do not forward all funds to the developer without the developer proving their legitimacy first. Currently, we are incrementally forwarding funds to developers as new projects deploy. The logic here is that if a developer runs away with the funds without delivering on his promises, people will just stop investing in new projects. However, it is conceivable that a developer can have multiple projects deploy before investors see any return. To limit the degree to which a developer can scam users, perhaps we should require that investors are receiving some return before further projects can be deployed and more funds are sent to the developer. 
