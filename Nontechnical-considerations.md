@@ -13,11 +13,11 @@ One obvious safe guard we can put in place would prevent upgrading contracts tha
 ## External Exchanges 
 We need to figure out how our token is going to interact with external exchanges. Are we keeping a list of valid exchanges? This needs to be sorted out because our ERC20 token will not change.
 
-##Authentication 
+## Authentication 
 
 We need to figure out what information we need to collect about our users initially. The nature of this data will likely change, but we still need to know this authentication process will fit in respect to the current application. I'm thinking that the buyTokens method will need to have a buffer contract. The buffer contract will authenticate investors, and then hit the crowdsale and buy tokens on its behalf. As legal requirements change, we can upgrade the buffer.  
 
-##Escrow 
+## Escrow 
 
 Legit ICOs do not forward all funds to the developer without the developer proving their legitimacy first. Currently, we are incrementally forwarding funds to developers as new projects deploy. The logic here is that if a developer runs away with the funds without delivering on his promises, people will just stop investing in new projects. However, it is conceivable that a developer can have multiple projects deploy before investors see any return. To limit the degree to which a developer can scam users, perhaps we should require that investors are receiving some return before new projects can be deployed. 
  
