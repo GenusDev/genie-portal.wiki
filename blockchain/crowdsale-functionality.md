@@ -29,6 +29,11 @@ Every site proposal adds 6 months to the refundable timeline
 * investor list length should increase by one when its not already on the list. otherwise, it should stay the same.
 
 
+# ActivateProject
+* Projects pitched without a capital requirement are deployed and activated immediately upon mount. The tokens associated with these projects are given to the developer, who may distribute them as they choose fit.
+* On each vote, projects are compared and the project with the most votes is identified. When that project has reached its capital requirement, it activates.
+
+
 # Buying/Creating Tokens
 * Initial issuance Token / Primary market distribution
 * Tokens are created as they are purchased

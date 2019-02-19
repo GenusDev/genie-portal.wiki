@@ -105,3 +105,9 @@ IRR | decimal |
 units | integer |
 mo_paid_taxes | decimal |
 vacancy | decimal |
+
+
+
+
+----
+## Blockchain Data Integration
