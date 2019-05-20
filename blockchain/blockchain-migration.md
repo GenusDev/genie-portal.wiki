@@ -1,8 +1,8 @@
-<p><img src="https://github.com/GenusDev/genusdev-assets/blob/master/Product_ui_mockups_design/img-genieportal-design--25.png" /></p>
+<p><img src="https://github.com/GenusDev/genie-portal/wiki/Images/contractInteractionsDiagram-01.png" /></p>
 
 
 ## Deploys contracts by specifying
-* rate, the rate is set on a one to one basis with wei, meaning the price per token is pegged to the price of wei. The important factor will be what denomination we set our token at in the front-end. As of now we are going with 100,000. Previously we had set the price to 50, which which would have made the price of each token .02, or 1/50. This seemed arbitrary, which is why we switched to a 1 to 1 basis. (This is subject to an analysis of price vs exchange rate, and their significant differences (which is unclear as of now)). 
+* rate, the rate is set on a one to one basis with wei, meaning the price per token is pegged to the price of wei. The important factor will be what denomination we set our token at in the front-end. As of now we are going with 100,000. Previously we had set the price to 50, which which would have made the price of each token .02, or 1/50. This seemed arbitrary, which is why we switched to a 1 to 1 basis. (This is subject to an analysis of price vs exchange rate, and their significant differences (which is unclear as of now)).
 
 ## Contract linking
 Allows you to use a library within a contract. We are using ECRecovery to facilitate signing and paying for transactions for someone else's behalf, for voting.
