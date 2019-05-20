@@ -13,5 +13,16 @@ to reset, run
 ```bash
 truffle migrate --compile-all --reset --network ropsten
 ```
-
-then for each seed 
+then for each seed
+```bash
+truffle exec step1 -network seedInvestor1
+```
+```bash
+truffle exec step2 -network seedInvestor2
+```
+```bash
+truffle exec step3 -network seedInvestor1
+```
+```bash
+truffle exec step4 -network seedInvestor1
+```
