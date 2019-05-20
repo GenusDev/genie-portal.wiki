@@ -21,7 +21,6 @@
 | Date of Creation   | Date of Creation |               |   
 
 
-
 ## UserSummaryData
 
 column name | data type | details
