@@ -22,7 +22,6 @@ The original approach to this site was to have some data on on a blockchain, and
 | Date of Creation   | Date of Creation |               |   
 
 
-
 ## UserSummaryData
 
 column name | data type | details
@@ -106,3 +105,9 @@ IRR | decimal |
 units | integer |
 mo_paid_taxes | decimal |
 vacancy | decimal |
+
+
+
+
+----
+## Blockchain Data Integration
