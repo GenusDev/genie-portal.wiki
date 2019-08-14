@@ -1,4 +1,5 @@
 
+The original approach to this site was to have some data on on a blockchain, and most data on a rails based database. As the project has developed, we have made the strategic choice to host all project related data onChain, and to use Metamask and Ethereum wallets as the basis for the user authentication. 
 
 
 * Upload pdf through AWS and reference link in code
@@ -7,16 +8,16 @@
 |:------------------:|:----------------:|:-------------:|
 |        Title       |       Title      |               |
 |                    |     Valuation    |               |
-|   Summary          |                  |               |
+|                    |       Summary    |               |
 |                    | Capital Required |               |
-|      Cashflow      |                  |               |  
-|     Projections    |                  |               |   
-| Actuals (previous) |   Actuals (new)  |               |
+|                    |     Cashflow     |               |  
+|                    |      Projections |               |   
+|                    |   Actuals        |               |
 |                    |                  | Business Plan |  
 |                    | Lat              |               |   
 |                    | long             |               |  
-|      Continent     |                  |               |   
-|        City        |                  |               |  
+|                    |      Continent   |               |   
+|                    |          City    |               |  
 | Country            |                  |               |   
 | Date of Creation   | Date of Creation |               |   
 
